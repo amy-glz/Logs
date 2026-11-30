@@ -1,0 +1,1982 @@
+========================================
+ Array Job:   813642
+ Task ID:     61
+ Node:        amdcpu-hpc-06
+ Carpeta:     0.7MeV
+ Energía G4:  0.7 MeV
+ Eventos:     100
+========================================
+pre spack
+spack loaded
+Spack 2
+Limpieza total
+Toolchain único GCC 14
+Forzar compiladores
+✅ Entorno listo
+CC  = /shared/spack/opt/spack/linux-almalinux9-zen4/gcc-11.4.1/gcc-14.2.0-hyrafnszq6htvex7ham2k4v2ug57brjt/bin/gcc
+CXX = /shared/spack/opt/spack/linux-almalinux9-zen4/gcc-11.4.1/gcc-14.2.0-hyrafnszq6htvex7ham2k4v2ug57brjt/bin/g++
+cmake = /usr/bin/cmake
+cmake version 3.26.5
+Running molecularDNA in /lustre/home/agonzalez/SimGeant4/G4.V11-Yuca/DNA/LET/BuildShin/0.7MeV/run-LET_61
+Geometries copied
+
+**************************************************************
+ Geant4 version Name: geant4-11-03 [MT]   (6-December-2024)
+  << in Multi-threaded mode >> 
+                       Copyright : Geant4 Collaboration
+                      References : NIM A 506 (2003), 250-303
+                                 : IEEE-TNS 53 (2006), 270-278
+                                 : NIM A 835 (2016), 186-225
+                             WWW : http://geant4.org/
+**************************************************************
+
+/process/chem/TimeStepModel IRT_syn
+/scheduler/endTime 5.0 ns
+/scheduler/maxNullTimeSteps 10000000
+/world/worldSize 50 um
+/cell/radiusSize 14 2.5 14 um
+/dnageom/placementSize 75 75 75 nm
+/dnageom/fractalScaling 75 75 75 nm
+/dnageom/definitionFile geometries/cube-centred-X-8.txt
+/dnageom/placementVolume turn geometries/turned_solenoid_750_withHistone.txt
+/dnageom/placementVolume turntwist geometries/turned_twisted_solenoid_750_withHistone.txt true
+/dnageom/placementVolume straight geometries/straight_solenoid_750_withHistone.txt
+/dnageom/radicalKillDistance 9 nm
+/dnageom/interactionDirectRange 3.5 angstrom
+/dnadamage/directDamageLower 5 eV
+/dnadamage/directDamageUpper 37.5 eV
+/dnadamage/indirectOHBaseChance 1.0
+/dnadamage/indirectOHStrandChance 0.405
+/dnadamage/inductionOHChance 0.0
+/dnadamage/indirectHBaseChance 1.0
+/dnadamage/indirectHStrandChance 0.0
+/dnadamage/inductionHChance 0.0
+/dnadamage/indirectEaqBaseChance 1.0
+/dnadamage/indirectEaqStrandChance 0.0
+/dnadamage/inductionEaqChance 0.0
+/chromosome/add cell ellipse 7100 2500 7100 0 0 0 nm 0 0 0
+/run/initialize
+
+==========================================================================================
+G4TaskRunManager :: Using G4ThreadPool...
+==========================================================================================
+
+Histones placed per chromosome:
+Chromosome               Histones
+-----------------------------------
+cell : 32594970
+Base Pairs placed per chromosome:
+Chromosome               Base Pairs
+-----------------------------------
+cell : 6405886128
+-------------------------------
+--- G4CoupledTransportation is used 
+/run/physicsModified
+=======================================================================
+======                 Electromagnetic Physics Parameters      ========
+=======================================================================
+LPM effect enabled                                 1
+Enable creation and use of sampling tables         0
+Apply cuts on all EM processes                     0
+Use combined TransportationWithMsc                 Disabled
+Use general process                                0
+Enable linear polarisation for gamma               0
+Enable photoeffect sampling below K-shell          1
+Enable sampling of quantum entanglement            0
+X-section factor for integral approach             0.8
+Min kinetic energy for tables                      10 eV 
+Max kinetic energy for tables                      600 MeV
+Number of bins per decade of a table               20
+Verbose level                                      1
+Verbose level for worker thread                    0
+Bremsstrahlung energy threshold above which 
+  primary e+- is added to the list of secondary    100 TeV
+Bremsstrahlung energy threshold above which primary
+  muon/hadron is added to the list of secondary    100 TeV
+Positron annihilation at rest model                AllisonPositronium
+Enable 3 gamma annihilation on fly                 0
+Lowest triplet kinetic energy                      1 MeV
+Enable sampling of gamma linear polarisation       0
+5D gamma conversion model type                     0
+5D gamma conversion model on isolated ion          0
+Use Ricardo-Gerardo pair production model          0
+Livermore data directory                           epics_2017
+=======================================================================
+======                 Ionisation Parameters                   ========
+=======================================================================
+Step function for e+-                              (0.2, 0.01 mm)
+Step function for muons/hadrons                    (0.1, 0.05 mm)
+Step function for light ions                       (0.1, 0.02 mm)
+Step function for general ions                     (0.1, 0.001 mm)
+Lowest e+e- kinetic energy                         0 eV 
+Lowest muon/hadron kinetic energy                  1 keV
+Use ICRU90 data                                    1
+Fluctuations of dE/dx are enabled                  1
+Type of fluctuation model for leptons and hadrons  Universal
+Use built-in Birks satuaration                     0
+Build CSDA range enabled                           0
+Use cut as a final range enabled                   0
+Enable angular generator interface                 1
+Max kinetic energy for CSDA tables                 1 GeV
+Max kinetic energy for NIEL computation            0 eV 
+Linear loss limit                                  0.01
+Read data from file for e+e- pair production by mu 0
+=======================================================================
+======                 Multiple Scattering Parameters          ========
+=======================================================================
+Type of msc step limit algorithm for e+-           2
+Type of msc step limit algorithm for muons/hadrons 0
+Msc lateral displacement for e+- enabled           1
+Msc lateral displacement for muons and hadrons     0
+Urban msc model lateral displacement alg96         1
+Range factor for msc step limit for e+-            0.08
+Range factor for msc step limit for muons/hadrons  0.2
+Geometry factor for msc step limitation of e+-     2.5
+Safety factor for msc step limit for e+-           0.6
+Skin parameter for msc step limitation of e+-      3
+Lambda limit for msc step limit for e+-            1 mm
+Use Mott correction for e- scattering              1
+Factor used for dynamic computation of angular 
+  limit between single and multiple scattering     1
+Fixed angular limit between single 
+  and multiple scattering                          3.1416 rad
+Upper energy limit for e+- multiple scattering     100 MeV
+Type of electron single scattering model           0
+Type of nuclear form-factor                        1
+Screening factor                                   1
+=======================================================================
+======                 Atomic Deexcitation Parameters          ========
+=======================================================================
+Fluorescence enabled                               1
+Directory in G4LEDATA for fluorescence data files  fluor
+Auger electron cascade enabled                     1
+PIXE atomic de-excitation enabled                  0
+De-excitation module ignores cuts                  1
+Type of PIXE cross section for hadrons             Empirical
+Type of PIXE cross section for e+-                 Livermore
+=======================================================================
+======                 DNA Physics Parameters                  ========
+=======================================================================
+Use fast sampling in DNA models                    1
+Use Stationary option in DNA models                0
+Use DNA with multiple scattering of e-             0
+Use DNA e- solvation model type                    11003
+Use DNA Chemistry model                            IRT_syn
+=======================================================================
+
+### ===  Deexcitation model UAtomDeexcitation is activated for 1 region:
+          DefaultRegionForTheWorld  1  1  0
+### ===  Auger flag: 1
+### ===  Ignore cuts flag:   1
+
+phot:  for gamma SubType=12 BuildTable=0
+      LambdaPrime table from 200 keV to 600 MeV in 72 bins 
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+ LivermorePhElectric : Emin=    0 eV  Emax=  600 MeV  SauterGavrila Fluo
+
+compt:  for gamma SubType=13 BuildTable=1
+      Lambda table from 10 eV  to 1 MeV, 21 bins/decade, spline: 1
+      LambdaPrime table from 1 MeV to 600 MeV in 57 bins 
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+   LowEPComptonModel : Emin=    0 eV  Emax=   20 MeV Fluo
+        KleinNishina : Emin=   20 MeV Emax=  600 MeV Fluo
+
+conv:  for gamma SubType=14 BuildTable=1
+      Lambda table from 1.022 MeV to 600 MeV, 28 bins/decade, spline: 1
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+     BetheHeitlerLPM : Emin=    0 eV  Emax=  600 MeV  ModifiedTsai
+
+Rayl:  for gamma SubType=11 BuildTable=1
+      Lambda table from 10 eV  to 150 keV, 21 bins/decade, spline: 0
+      LambdaPrime table from 150 keV to 600 MeV in 74 bins 
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+   LivermoreRayleigh : Emin=    0 eV  Emax=  600 MeV  CullenGenerator
+
+msc:  for e-  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+  GoudsmitSaunderson : Emin=    1 MeV Emax=  600 MeV Nbins=60   1 MeV - 600 MeV
+          StepLim=SafetyPlus Rfact=0.08 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=3 Llim=1 mm
+
+eIoni:  for e-  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.2, 0.01 mm), integ: 3, fluct: 1, linLossLim= 0.01
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+        MollerBhabha : Emin=    1 MeV Emax=  600 MeV  deltaVI
+
+eBrem:  for e-  XStype:4  SubType=3
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      LPM flag: 1 for E > 0.6 GeV,  VertexHighEnergyTh(GeV)= 100000
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+             eBremSB : Emin=    1 MeV Emax=  600 MeV  AngularGen2BS
+
+e-_G4DNAElectronSolvation:  for e- SubType=58 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNAOneStepThermalizationModel_Meesungnoen2002 : Emin=    0 eV  Emax=  7.4 eV 
+          DummyModel : Emin=  7.4 eV  Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+e-_G4DNAElastic:  for e- SubType=51 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNAChampionElasticModel : Emin=    0 eV  Emax=    1 MeV
+          DummyModel : Emin=    1 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+e-_G4DNAExcitation:  for e- SubType=52 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNABornExcitationModel : Emin=    0 eV  Emax=    1 MeV
+          DummyModel : Emin=    1 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+e-_G4DNAIonisation:  for e- SubType=53 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNABornIonisationModel : Emin=    0 eV  Emax=    1 MeV  deltaBorn Fluo
+          DummyModel : Emin=    1 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+e-_G4DNAVibExcitation:  for e- SubType=54 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNASancheExcitationModel : Emin=    0 eV  Emax=  100 eV 
+          DummyModel : Emin=  100 eV  Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+e-_G4DNAAttachment:  for e- SubType=55 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNAMeltonAttachmentModel : Emin=    0 eV  Emax=   13 eV 
+          DummyModel : Emin=   13 eV  Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+msc:  for e+  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+  GoudsmitSaunderson : Emin=    0 eV  Emax=  600 MeV Nbins=140 100 eV  - 600 MeV
+          StepLim=SafetyPlus Rfact=0.08 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=3 Llim=1 mm
+
+eIoni:  for e+  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.2, 0.01 mm), integ: 3, fluct: 1, linLossLim= 0.01
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+        MollerBhabha : Emin=    0 eV  Emax=  600 MeV  deltaVI
+
+eBrem:  for e+  XStype:4  SubType=3
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      LPM flag: 1 for E > 0.6 GeV,  VertexHighEnergyTh(GeV)= 100000
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+             eBremSB : Emin=    0 eV  Emax=  600 MeV  AngularGen2BS
+
+annihil:  for e+ XStype:2 SubType=5 AtRestModel:Allison BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+            eplus2gg : Emin=    0 eV  Emax=  600 MeV
+
+msc:  for proton  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+            UrbanMsc : Emin=    1 MeV Emax=  600 MeV Nbins=60   1 MeV - 600 MeV
+          StepLim=Minimal Rfact=0.2 Gfact=2.5 Sfact=0.6 DispFlag:0 Skin=3 Llim=1 mm
+
+hIoni:  for proton  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.1, 0.05 mm), integ: 3, fluct: 1, linLossLim= 0.01
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+          BetheBloch : Emin=  300 MeV Emax=  600 MeV  deltaVI
+
+proton_G4DNAElastic:  for proton SubType=51 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+  DNAIonElasticModel : Emin=    0 eV  Emax=    1 MeV
+          DummyModel : Emin=    1 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+proton_G4DNAExcitation:  for proton SubType=52 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNAMillerGreenExcitationModel : Emin=    0 eV  Emax=  500 keV
+DNABornExcitationModel : Emin=  500 keV Emax=  100 MeV
+DNARPWBAExcitationModel : Emin=  100 MeV Emax=  300 MeV
+          DummyModel : Emin=  300 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+proton_G4DNAIonisation:  for proton SubType=53 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNARuddIonisationExtendedModel : Emin=    0 eV  Emax=  500 keV  deltaRudd Fluo
+DNABornIonisationModel : Emin=  500 keV Emax=  100 MeV  deltaBorn Fluo
+DNARPWBAIonisationModel : Emin=  100 MeV Emax=  300 MeV  deltaBorn Fluo
+          DummyModel : Emin=  300 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+proton_G4DNAChargeDecrease:  for proton SubType=56 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNADingfelderChargeDecreaseModel : Emin=    0 eV  Emax=  600 MeV
+
+msc:  for GenericIon  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+            UrbanMsc : Emin=    1 MeV Emax=  600 MeV
+          StepLim=Minimal Rfact=0.2 Gfact=2.5 Sfact=0.6 DispFlag:0 Skin=3 Llim=1 mm
+
+ionIoni:  for GenericIon  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.1, 0.001 mm), integ: 3, fluct: 1, linLossLim= 0.02
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+          BetheBloch : Emin=  300 MeV Emax=  600 MeV  deltaVI
+
+GenericIon_G4DNAIonisation:  for GenericIon SubType=53 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNARuddIonisationExtendedModel : Emin=    0 eV  Emax=  300 MeV  deltaRudd Fluo
+          DummyModel : Emin=  300 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+nuclearStopping:  for GenericIon SubType=8 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+   ICRU49NucStopping : Emin=    0 eV  Emax=    1 MeV
+======================================================================
+======          Radioactive Decay Physics Parameters           =======
+======================================================================
+min MeanLife (from G4NuclideTable)                1 ns 
+Max life time (from G4DeexPrecoParameters)        1000 ps 
+Internal e- conversion flag                       1
+Stored internal conversion coefficients           1
+Enabled atomic relaxation mode                    1
+Enable correlated gamma emission                  0
+Max 2J for sampling of angular correlations       10
+Atomic de-excitation enabled                      1
+Auger electron emission enabled                   1
+Check EM cuts disabled for atomic de-excitation   1
+Use Bearden atomic level energies                 0
+Use ANSTO fluorescence model                      0
+Threshold for very long decay time at rest        1 y  
+======================================================================
+
+====================================================================
+                  HADRONIC PROCESSES SUMMARY (verbose level 1)
+-------------------------------------------------------------------------
+                           Hadronic Processes for GenericIon
+  Process: RadioactiveDecay
+
+msc:  for alpha  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+            UrbanMsc : Emin=    1 MeV Emax=  600 MeV
+          StepLim=Minimal Rfact=0.2 Gfact=2.5 Sfact=0.6 DispFlag:0 Skin=3 Llim=1 mm
+
+ionIoni:  for alpha  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.1, 0.02 mm), integ: 3, fluct: 1, linLossLim= 0.02
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+          BetheBloch : Emin=  300 MeV Emax=  600 MeV  deltaVI
+
+alpha_G4DNAElastic:  for alpha SubType=51 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+  DNAIonElasticModel : Emin=    0 eV  Emax=    1 MeV
+          DummyModel : Emin=    1 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+alpha_G4DNAExcitation:  for alpha SubType=52 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNAMillerGreenExcitationModel : Emin=    0 eV  Emax=  400 MeV
+          DummyModel : Emin=  400 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+alpha_G4DNAIonisation:  for alpha SubType=53 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNARuddIonisationExtendedModel : Emin=    0 eV  Emax=  400 MeV  deltaRudd Fluo
+          DummyModel : Emin=  400 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+alpha_G4DNAChargeDecrease:  for alpha SubType=56 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNADingfelderChargeDecreaseModel : Emin=    0 eV  Emax=  600 MeV
+
+msc:  for alpha+  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+            UrbanMsc : Emin=    1 MeV Emax=  600 MeV
+          StepLim=Minimal Rfact=0.2 Gfact=2.5 Sfact=0.6 DispFlag:0 Skin=3 Llim=1 mm
+
+hIoni:  for alpha+  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.1, 0.05 mm), integ: 3, fluct: 1, linLossLim= 0.01
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+          BetheBloch : Emin=  300 MeV Emax=  600 MeV  deltaVI
+
+alpha+_G4DNAElastic:  for alpha+ SubType=51 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+  DNAIonElasticModel : Emin=    0 eV  Emax=    1 MeV
+          DummyModel : Emin=    1 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+alpha+_G4DNAExcitation:  for alpha+ SubType=52 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNAMillerGreenExcitationModel : Emin=    0 eV  Emax=  400 MeV
+          DummyModel : Emin=  400 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+alpha+_G4DNAIonisation:  for alpha+ SubType=53 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNARuddIonisationExtendedModel : Emin=    0 eV  Emax=  400 MeV  deltaRudd Fluo
+          DummyModel : Emin=  400 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+alpha+_G4DNAChargeIncrease:  for alpha+ SubType=57 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNADingfelderChargeIncreaseModel : Emin=    0 eV  Emax=  600 MeV
+
+alpha+_G4DNAChargeDecrease:  for alpha+ SubType=56 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNADingfelderChargeDecreaseModel : Emin=    0 eV  Emax=  600 MeV
+
+msc:  for anti_proton  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+        WentzelVIUni : Emin=    0 eV  Emax=  600 MeV
+          StepLim=Minimal Rfact=0.2 Gfact=2.5 Sfact=0.6 DispFlag:0 Skin=3 Llim=1 mm
+
+hIoni:  for anti_proton  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.1, 0.05 mm), integ: 3, fluct: 1, linLossLim= 0.01
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+            ICRU73QO : Emin=    0 eV  Emax=    2 MeV  deltaVI
+          BetheBloch : Emin=    2 MeV Emax=  600 MeV  deltaVI
+
+helium_G4DNAElastic:  for helium SubType=51 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+  DNAIonElasticModel : Emin=    0 eV  Emax=    1 MeV
+          DummyModel : Emin=    1 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+helium_G4DNAExcitation:  for helium SubType=52 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNAMillerGreenExcitationModel : Emin=    0 eV  Emax=  400 MeV
+          DummyModel : Emin=  400 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+helium_G4DNAIonisation:  for helium SubType=53 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNARuddIonisationExtendedModel : Emin=    0 eV  Emax=  400 MeV  deltaRudd Fluo
+          DummyModel : Emin=  400 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+helium_G4DNAChargeIncrease:  for helium SubType=57 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNADingfelderChargeIncreaseModel : Emin=    0 eV  Emax=  600 MeV
+
+hydrogen_G4DNAElastic:  for hydrogen SubType=51 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+  DNAIonElasticModel : Emin=    0 eV  Emax=    1 MeV
+          DummyModel : Emin=    1 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+hydrogen_G4DNAExcitation:  for hydrogen SubType=52 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNAMillerGreenExcitationModel : Emin=    0 eV  Emax=  300 MeV
+          DummyModel : Emin=  300 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+hydrogen_G4DNAIonisation:  for hydrogen SubType=53 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNARuddIonisationExtendedModel : Emin=    0 eV  Emax=  300 MeV  deltaRudd Fluo
+          DummyModel : Emin=  300 MeV Emax=  600 MeV
+          StepLim=UseSafety Rfact=0.04 Gfact=2.5 Sfact=0.6 DispFlag:1 Skin=1 Llim=1 mm
+
+hydrogen_G4DNAChargeIncrease:  for hydrogen SubType=57 BuildTable=0
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+DNADingfelderChargeIncreaseModel : Emin=    0 eV  Emax=  600 MeV
+
+msc:  for kaon+  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+        WentzelVIUni : Emin=    0 eV  Emax=  600 MeV
+          StepLim=Minimal Rfact=0.2 Gfact=2.5 Sfact=0.6 DispFlag:0 Skin=3 Llim=1 mm
+
+hIoni:  for kaon+  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.1, 0.05 mm), integ: 3, fluct: 1, linLossLim= 0.01
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+               Bragg : Emin=    0 eV  Emax=1.05231 MeV  deltaVI
+          BetheBloch : Emin=1.05231 MeV Emax=  600 MeV  deltaVI
+
+msc:  for kaon-  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+        WentzelVIUni : Emin=    0 eV  Emax=  600 MeV
+          StepLim=Minimal Rfact=0.2 Gfact=2.5 Sfact=0.6 DispFlag:0 Skin=3 Llim=1 mm
+
+hIoni:  for kaon-  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.1, 0.05 mm), integ: 3, fluct: 1, linLossLim= 0.01
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+            ICRU73QO : Emin=    0 eV  Emax=1.05231 MeV  deltaVI
+          BetheBloch : Emin=1.05231 MeV Emax=  600 MeV  deltaVI
+
+msc:  for mu+  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+        WentzelVIUni : Emin=    0 eV  Emax=  600 MeV
+          StepLim=Minimal Rfact=0.2 Gfact=2.5 Sfact=0.6 DispFlag:0 Skin=3 Llim=1 mm
+
+hIoni:  for mu+  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.1, 0.05 mm), integ: 3, fluct: 1, linLossLim= 0.01
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+               Bragg : Emin=    0 eV  Emax=225.219 keV  deltaVI
+          BetheBloch : Emin=225.219 keV Emax=  600 MeV  deltaVI
+
+msc:  for mu-  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+        WentzelVIUni : Emin=    0 eV  Emax=  600 MeV
+          StepLim=Minimal Rfact=0.2 Gfact=2.5 Sfact=0.6 DispFlag:0 Skin=3 Llim=1 mm
+
+hIoni:  for mu-  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.1, 0.05 mm), integ: 3, fluct: 1, linLossLim= 0.01
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+            ICRU73QO : Emin=    0 eV  Emax=225.219 keV  deltaVI
+          BetheBloch : Emin=225.219 keV Emax=  600 MeV  deltaVI
+
+msc:  for pi+  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+        WentzelVIUni : Emin=    0 eV  Emax=  600 MeV
+          StepLim=Minimal Rfact=0.2 Gfact=2.5 Sfact=0.6 DispFlag:0 Skin=3 Llim=1 mm
+
+hIoni:  for pi+  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.1, 0.05 mm), integ: 3, fluct: 1, linLossLim= 0.01
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+               Bragg : Emin=    0 eV  Emax=297.505 keV  deltaVI
+          BetheBloch : Emin=297.505 keV Emax=  600 MeV  deltaVI
+
+msc:  for pi-  SubType= 10
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+        WentzelVIUni : Emin=    0 eV  Emax=  600 MeV
+          StepLim=Minimal Rfact=0.2 Gfact=2.5 Sfact=0.6 DispFlag:0 Skin=3 Llim=1 mm
+
+hIoni:  for pi-  XStype:3  SubType=2
+      dE/dx and range tables from 10 eV  to 600 MeV in 160 bins
+      Lambda tables from threshold to 600 MeV, 20 bins/decade, spline: 1
+      StepFunction=(0.1, 0.05 mm), integ: 3, fluct: 1, linLossLim= 0.01
+      ===== EM models for the G4Region  DefaultRegionForTheWorld ======
+            ICRU73QO : Emin=    0 eV  Emax=297.505 keV  deltaVI
+          BetheBloch : Emin=297.505 keV Emax=  600 MeV  deltaVI
+
+=========================================================================
+--> G4TaskRunManager::CreateAndStartWorkers() --> Initializing workers...
+=========================================================================
+
+G4WT3 > /scheduler/endTime 5.0 ns
+G4WT3 > /scheduler/maxNullTimeSteps 10000000
+G4WT3 > /world/worldSize 50 um
+G4WT3 > /cell/radiusSize 14 2.5 14 um
+G4WT3 > /dnageom/placementSize 75 75 75 nm
+G4WT3 > /dnageom/fractalScaling 75 75 75 nm
+G4WT3 > /dnageom/definitionFile geometries/cube-centred-X-8.txt
+G4WT3 > /dnageom/placementVolume turn geometries/turned_solenoid_750_withHistone.txt
+G4WT3 > /dnageom/placementVolume turntwist geometries/turned_twisted_solenoid_750_withHistone.txt true
+G4WT3 > /dnageom/placementVolume straight geometries/straight_solenoid_750_withHistone.txt
+G4WT3 > /dnageom/radicalKillDistance 9 nm
+G4WT3 > /dnageom/interactionDirectRange 3.5 angstrom
+G4WT3 > /dnadamage/directDamageLower 5 eV
+G4WT3 > /dnadamage/directDamageUpper 37.5 eV
+G4WT3 > /dnadamage/indirectOHBaseChance 1.0
+G4WT3 > /dnadamage/indirectOHStrandChance 0.405
+G4WT3 > /dnadamage/inductionOHChance 0.0
+G4WT3 > /dnadamage/indirectHBaseChance 1.0
+G4WT3 > /dnadamage/indirectHStrandChance 0.0
+G4WT3 > /dnadamage/inductionHChance 0.0
+G4WT3 > /dnadamage/indirectEaqBaseChance 1.0
+G4WT3 > /dnadamage/indirectEaqStrandChance 0.0
+G4WT3 > /dnadamage/inductionEaqChance 0.0
+G4WT3 > /chromosome/add cell ellipse 7100 2500 7100 0 0 0 nm 0 0 0
+G4WT3 > /run/initialize 
+G4WT3 > /run/physicsModified 
+G4WT3 > /run/verbose 1
+G4WT3 > /control/verbose 1
+G4WT3 > /scheduler/endTime 5.0 ns
+G4WT3 > /scheduler/maxNullTimeSteps 10000000
+G4WT3 > /world/worldSize 50 um
+G4WT3 > /cell/radiusSize 14 2.5 14 um
+G4WT3 > /dnageom/placementSize 75 75 75 nm
+G4WT3 > /dnageom/fractalScaling 75 75 75 nm
+G4WT3 > /dnageom/definitionFile geometries/cube-centred-X-8.txt
+G4WT3 > /dnageom/placementVolume turn geometries/turned_solenoid_750_withHistone.txt
+G4WT3 > /dnageom/placementVolume turntwist geometries/turned_twisted_solenoid_750_withHistone.txt true
+G4WT3 > /dnageom/placementVolume straight geometries/straight_solenoid_750_withHistone.txt
+G4WT3 > /dnageom/radicalKillDistance 9 nm
+G4WT3 > /dnageom/interactionDirectRange 3.5 angstrom
+G4WT3 > /dnadamage/directDamageLower 5 eV
+G4WT3 > /dnadamage/directDamageUpper 37.5 eV
+G4WT3 > /dnadamage/indirectOHBaseChance 1.0
+G4WT3 > /dnadamage/indirectOHStrandChance 0.405
+G4WT3 > /dnadamage/inductionOHChance 0.0
+G4WT3 > /dnadamage/indirectHBaseChance 1.0
+G4WT3 > /dnadamage/indirectHStrandChance 0.0
+G4WT3 > /dnadamage/inductionHChance 0.0
+G4WT3 > /dnadamage/indirectEaqBaseChance 1.0
+G4WT3 > /dnadamage/indirectEaqStrandChance 0.0
+G4WT3 > /dnadamage/inductionEaqChance 0.0
+G4WT3 > /chromosome/add cell ellipse 7100 2500 7100 0 0 0 nm 0 0 0
+G4WT3 > /run/initialize 
+G4WT3 > /run/physicsModified 
+G4WT2 > /scheduler/endTime 5.0 ns
+G4WT2 > /scheduler/maxNullTimeSteps 10000000
+G4WT2 > /world/worldSize 50 um
+G4WT2 > /cell/radiusSize 14 2.5 14 um
+G4WT2 > /dnageom/placementSize 75 75 75 nm
+G4WT2 > /dnageom/fractalScaling 75 75 75 nm
+G4WT2 > /dnageom/definitionFile geometries/cube-centred-X-8.txt
+G4WT2 > /dnageom/placementVolume turn geometries/turned_solenoid_750_withHistone.txt
+G4WT2 > /dnageom/placementVolume turntwist geometries/turned_twisted_solenoid_750_withHistone.txt true
+G4WT2 > /dnageom/placementVolume straight geometries/straight_solenoid_750_withHistone.txt
+G4WT2 > /dnageom/radicalKillDistance 9 nm
+G4WT2 > /dnageom/interactionDirectRange 3.5 angstrom
+G4WT2 > /dnadamage/directDamageLower 5 eV
+G4WT2 > /dnadamage/directDamageUpper 37.5 eV
+G4WT2 > /dnadamage/indirectOHBaseChance 1.0
+G4WT2 > /dnadamage/indirectOHStrandChance 0.405
+G4WT2 > /dnadamage/inductionOHChance 0.0
+G4WT2 > /dnadamage/indirectHBaseChance 1.0
+G4WT2 > /dnadamage/indirectHStrandChance 0.0
+G4WT2 > /dnadamage/inductionHChance 0.0
+G4WT2 > /dnadamage/indirectEaqBaseChance 1.0
+G4WT2 > /dnadamage/indirectEaqStrandChance 0.0
+G4WT2 > /dnadamage/inductionEaqChance 0.0
+G4WT2 > /chromosome/add cell ellipse 7100 2500 7100 0 0 0 nm 0 0 0
+G4WT2 > /run/initialize 
+G4WT2 > /run/physicsModified 
+G4WT2 > /run/verbose 1
+G4WT2 > /control/verbose 1
+G4WT2 > /scheduler/endTime 5.0 ns
+G4WT2 > /scheduler/maxNullTimeSteps 10000000
+G4WT2 > /world/worldSize 50 um
+G4WT2 > /cell/radiusSize 14 2.5 14 um
+G4WT2 > /dnageom/placementSize 75 75 75 nm
+G4WT2 > /dnageom/fractalScaling 75 75 75 nm
+G4WT2 > /dnageom/definitionFile geometries/cube-centred-X-8.txt
+G4WT2 > /dnageom/placementVolume turn geometries/turned_solenoid_750_withHistone.txt
+G4WT2 > /dnageom/placementVolume turntwist geometries/turned_twisted_solenoid_750_withHistone.txt true
+G4WT2 > /dnageom/placementVolume straight geometries/straight_solenoid_750_withHistone.txt
+G4WT2 > /dnageom/radicalKillDistance 9 nm
+G4WT2 > /dnageom/interactionDirectRange 3.5 angstrom
+G4WT2 > /dnadamage/directDamageLower 5 eV
+G4WT2 > /dnadamage/directDamageUpper 37.5 eV
+G4WT2 > /dnadamage/indirectOHBaseChance 1.0
+G4WT2 > /dnadamage/indirectOHStrandChance 0.405
+G4WT2 > /dnadamage/inductionOHChance 0.0
+G4WT2 > /dnadamage/indirectHBaseChance 1.0
+G4WT2 > /dnadamage/indirectHStrandChance 0.0
+G4WT2 > /dnadamage/inductionHChance 0.0
+G4WT2 > /dnadamage/indirectEaqBaseChance 1.0
+G4WT2 > /dnadamage/indirectEaqStrandChance 0.0
+G4WT2 > /dnadamage/inductionEaqChance 0.0
+G4WT2 > /chromosome/add cell ellipse 7100 2500 7100 0 0 0 nm 0 0 0
+G4WT2 > /run/initialize 
+G4WT2 > /run/physicsModified 
+G4WT0 > /scheduler/endTime 5.0 ns
+G4WT0 > /scheduler/maxNullTimeSteps 10000000
+G4WT0 > /world/worldSize 50 um
+G4WT0 > /cell/radiusSize 14 2.5 14 um
+G4WT0 > /dnageom/placementSize 75 75 75 nm
+G4WT0 > /dnageom/fractalScaling 75 75 75 nm
+G4WT0 > /dnageom/definitionFile geometries/cube-centred-X-8.txt
+G4WT0 > /dnageom/placementVolume turn geometries/turned_solenoid_750_withHistone.txt
+G4WT0 > /dnageom/placementVolume turntwist geometries/turned_twisted_solenoid_750_withHistone.txt true
+G4WT0 > /dnageom/placementVolume straight geometries/straight_solenoid_750_withHistone.txt
+G4WT0 > /dnageom/radicalKillDistance 9 nm
+G4WT0 > /dnageom/interactionDirectRange 3.5 angstrom
+G4WT0 > /dnadamage/directDamageLower 5 eV
+G4WT0 > /dnadamage/directDamageUpper 37.5 eV
+G4WT0 > /dnadamage/indirectOHBaseChance 1.0
+G4WT0 > /dnadamage/indirectOHStrandChance 0.405
+G4WT0 > /dnadamage/inductionOHChance 0.0
+G4WT0 > /dnadamage/indirectHBaseChance 1.0
+G4WT0 > /dnadamage/indirectHStrandChance 0.0
+G4WT0 > /dnadamage/inductionHChance 0.0
+G4WT0 > /dnadamage/indirectEaqBaseChance 1.0
+G4WT0 > /dnadamage/indirectEaqStrandChance 0.0
+G4WT0 > /dnadamage/inductionEaqChance 0.0
+G4WT0 > /chromosome/add cell ellipse 7100 2500 7100 0 0 0 nm 0 0 0
+G4WT0 > /run/initialize 
+G4WT0 > /run/physicsModified 
+G4WT0 > /run/verbose 1
+G4WT0 > /control/verbose 1
+G4WT0 > /scheduler/endTime 5.0 ns
+G4WT0 > /scheduler/maxNullTimeSteps 10000000
+G4WT0 > /world/worldSize 50 um
+G4WT0 > /cell/radiusSize 14 2.5 14 um
+G4WT0 > /dnageom/placementSize 75 75 75 nm
+G4WT0 > /dnageom/fractalScaling 75 75 75 nm
+G4WT0 > /dnageom/definitionFile geometries/cube-centred-X-8.txt
+G4WT0 > /dnageom/placementVolume turn geometries/turned_solenoid_750_withHistone.txt
+G4WT0 > /dnageom/placementVolume turntwist geometries/turned_twisted_solenoid_750_withHistone.txt true
+G4WT0 > /dnageom/placementVolume straight geometries/straight_solenoid_750_withHistone.txt
+G4WT0 > /dnageom/radicalKillDistance 9 nm
+G4WT0 > /dnageom/interactionDirectRange 3.5 angstrom
+G4WT0 > /dnadamage/directDamageLower 5 eV
+G4WT0 > /dnadamage/directDamageUpper 37.5 eV
+G4WT0 > /dnadamage/indirectOHBaseChance 1.0
+G4WT0 > /dnadamage/indirectOHStrandChance 0.405
+G4WT0 > /dnadamage/inductionOHChance 0.0
+G4WT0 > /dnadamage/indirectHBaseChance 1.0
+G4WT0 > /dnadamage/indirectHStrandChance 0.0
+G4WT0 > /dnadamage/inductionHChance 0.0
+G4WT0 > /dnadamage/indirectEaqBaseChance 1.0
+G4WT0 > /dnadamage/indirectEaqStrandChance 0.0
+G4WT0 > /dnadamage/inductionEaqChance 0.0
+G4WT0 > /chromosome/add cell ellipse 7100 2500 7100 0 0 0 nm 0 0 0
+G4WT0 > /run/initialize 
+G4WT0 > /run/physicsModified 
+G4WT1 > /scheduler/endTime 5.0 ns
+G4WT1 > /scheduler/maxNullTimeSteps 10000000
+G4WT1 > /world/worldSize 50 um
+G4WT1 > /cell/radiusSize 14 2.5 14 um
+G4WT1 > /dnageom/placementSize 75 75 75 nm
+G4WT1 > /dnageom/fractalScaling 75 75 75 nm
+G4WT1 > /dnageom/definitionFile geometries/cube-centred-X-8.txt
+G4WT1 > /dnageom/placementVolume turn geometries/turned_solenoid_750_withHistone.txt
+G4WT1 > /dnageom/placementVolume turntwist geometries/turned_twisted_solenoid_750_withHistone.txt true
+G4WT1 > /dnageom/placementVolume straight geometries/straight_solenoid_750_withHistone.txt
+G4WT1 > /dnageom/radicalKillDistance 9 nm
+G4WT1 > /dnageom/interactionDirectRange 3.5 angstrom
+G4WT1 > /dnadamage/directDamageLower 5 eV
+G4WT1 > /dnadamage/directDamageUpper 37.5 eV
+G4WT1 > /dnadamage/indirectOHBaseChance 1.0
+G4WT1 > /dnadamage/indirectOHStrandChance 0.405
+G4WT1 > /dnadamage/inductionOHChance 0.0
+G4WT1 > /dnadamage/indirectHBaseChance 1.0
+G4WT1 > /dnadamage/indirectHStrandChance 0.0
+G4WT1 > /dnadamage/inductionHChance 0.0
+G4WT1 > /dnadamage/indirectEaqBaseChance 1.0
+G4WT1 > /dnadamage/indirectEaqStrandChance 0.0
+G4WT1 > /dnadamage/inductionEaqChance 0.0
+G4WT1 > /chromosome/add cell ellipse 7100 2500 7100 0 0 0 nm 0 0 0
+G4WT1 > /run/initialize 
+G4WT1 > /run/physicsModified 
+G4WT1 > /run/verbose 1
+G4WT1 > /control/verbose 1
+G4WT1 > /scheduler/endTime 5.0 ns
+G4WT1 > /scheduler/maxNullTimeSteps 10000000
+G4WT1 > /world/worldSize 50 um
+G4WT1 > /cell/radiusSize 14 2.5 14 um
+G4WT1 > /dnageom/placementSize 75 75 75 nm
+G4WT1 > /dnageom/fractalScaling 75 75 75 nm
+G4WT1 > /dnageom/definitionFile geometries/cube-centred-X-8.txt
+G4WT1 > /dnageom/placementVolume turn geometries/turned_solenoid_750_withHistone.txt
+G4WT1 > /dnageom/placementVolume turntwist geometries/turned_twisted_solenoid_750_withHistone.txt true
+G4WT1 > /dnageom/placementVolume straight geometries/straight_solenoid_750_withHistone.txt
+G4WT1 > /dnageom/radicalKillDistance 9 nm
+G4WT1 > /dnageom/interactionDirectRange 3.5 angstrom
+G4WT1 > /dnadamage/directDamageLower 5 eV
+G4WT1 > /dnadamage/directDamageUpper 37.5 eV
+G4WT1 > /dnadamage/indirectOHBaseChance 1.0
+G4WT1 > /dnadamage/indirectOHStrandChance 0.405
+G4WT1 > /dnadamage/inductionOHChance 0.0
+G4WT1 > /dnadamage/indirectHBaseChance 1.0
+G4WT1 > /dnadamage/indirectHStrandChance 0.0
+G4WT1 > /dnadamage/inductionHChance 0.0
+G4WT1 > /dnadamage/indirectEaqBaseChance 1.0
+G4WT1 > /dnadamage/indirectEaqStrandChance 0.0
+G4WT1 > /dnadamage/inductionEaqChance 0.0
+G4WT1 > /chromosome/add cell ellipse 7100 2500 7100 0 0 0 nm 0 0 0
+G4WT1 > /run/initialize 
+G4WT1 > /run/physicsModified 
+/run/printProgress 10
+/gps/pos/type Plane
+/gps/pos/shape Circle
+/gps/pos/centre 0 3000 0 nm
+/gps/pos/rot1 0 0 1
+/gps/pos/rot2 1 0 0
+/gps/pos/radius 7100 nm
+/gps/direction 0 -1 0
+/gps/particle proton
+/gps/energy 0.7 MeV
+/run/beamOn 100
+
+========= Table of registered couples ============================
+
+Index : 0     used in the geometry : Yes
+ Material : G4_Galactic
+ Range cuts        :  gamma  1 um     e-  1 um     e+  1 um  proton 1 um 
+ Energy thresholds :  gamma  100 eV     e-  100 eV     e+  100 eV  proton 100 eV 
+ Region(s) which use this couple : 
+    DefaultRegionForTheWorld
+
+Index : 1     used in the geometry : Yes
+ Material : G4_WATER
+ Range cuts        :  gamma  1 um     e-  1 um     e+  1 um  proton 1 um 
+ Energy thresholds :  gamma  100 eV     e-  242.143 eV     e+  239.346 eV  proton 100 eV 
+ Region(s) which use this couple : 
+    DefaultRegionForTheWorld
+    DefaultRegionForParallelWorld
+
+Index : 2     used in the geometry : Yes
+ Material : G4_DNA_PHOSPHATE
+ Range cuts        :  gamma  1 um     e-  1 um     e+  1 um  proton 1 um 
+ Energy thresholds :  gamma  100 eV     e-  203.632 eV     e+  201.101 eV  proton 100 eV 
+ Region(s) which use this couple : 
+    DefaultRegionForParallelWorld
+
+Index : 3     used in the geometry : Yes
+ Material : G4_DNA_DEOXYRIBOSE
+ Range cuts        :  gamma  1 um     e-  1 um     e+  1 um  proton 1 um 
+ Energy thresholds :  gamma  100 eV     e-  240.342 eV     e+  237.62 eV  proton 100 eV 
+ Region(s) which use this couple : 
+    DefaultRegionForParallelWorld
+
+Index : 4     used in the geometry : Yes
+ Material : G4_DNA_ADENINE
+ Range cuts        :  gamma  1 um     e-  1 um     e+  1 um  proton 1 um 
+ Energy thresholds :  gamma  100 eV     e-  224.845 eV     e+  222.255 eV  proton 100 eV 
+ Region(s) which use this couple : 
+    DefaultRegionForParallelWorld
+
+Index : 5     used in the geometry : Yes
+ Material : G4_DNA_THYMINE
+ Range cuts        :  gamma  1 um     e-  1 um     e+  1 um  proton 1 um 
+ Energy thresholds :  gamma  100 eV     e-  226.863 eV     e+  224.24 eV  proton 100 eV 
+ Region(s) which use this couple : 
+    DefaultRegionForParallelWorld
+
+Index : 6     used in the geometry : Yes
+ Material : G4_DNA_GUANINE
+ Range cuts        :  gamma  1 um     e-  1 um     e+  1 um  proton 1 um 
+ Energy thresholds :  gamma  100 eV     e-  223.369 eV     e+  220.792 eV  proton 100 eV 
+ Region(s) which use this couple : 
+    DefaultRegionForParallelWorld
+
+Index : 7     used in the geometry : Yes
+ Material : G4_DNA_CYTOSINE
+ Range cuts        :  gamma  1 um     e-  1 um     e+  1 um  proton 1 um 
+ Energy thresholds :  gamma  100 eV     e-  226.072 eV     e+  223.461 eV  proton 100 eV 
+ Region(s) which use this couple : 
+    DefaultRegionForParallelWorld
+
+==================================================================
+
+### Run 0 starts.
+G4WT1 > /run/printProgress 10
+G4WT0 > /run/printProgress 10
+G4WT3 > /run/printProgress 10
+G4WT2 > /run/printProgress 10
+
+==========================================================================================
+--> G4TaskRunManager::CreateAndStartWorkers() --> Creating 10 tasks with 10 events/task...
+==========================================================================================
+
+G4WT2 > ### Run 0 starts on worker thread 2.
+G4WT0 > ### Run 0 starts on worker thread 0.
+G4WT0 > AnalysisManager::Initialize() GetRunID : 0
+G4WT2 > AnalysisManager::Initialize() GetRunID : 0
+G4WT1 > ### Run 0 starts on worker thread 1.
+G4WT1 > AnalysisManager::Initialize() GetRunID : 0
+G4WT3 > ### Run 0 starts on worker thread 3.
+G4WT3 > AnalysisManager::Initialize() GetRunID : 0
+G4WT0 > ... set ntuple merging row mode : row-wise - done
+G4WT1 > ... set ntuple merging row mode : row-wise - done
+G4WT2 > ... set ntuple merging row mode : row-wise - done
+G4WT3 > ... set ntuple merging row mode : row-wise - done
+G4WT0 > ... create file : molecular-dna_t0.root - done
+G4WT0 > ... open analysis file : molecular-dna.root - done
+G4WT0 > ... open analysis file : molecular-dna_t0.root - done
+G4WT0 > --> Event 0 starts with initial seeds (8085850,82299242).
+G4WT1 > ... create file : molecular-dna_t1.root - done
+G4WT1 > ... open analysis file : molecular-dna.root - done
+G4WT1 > ... open analysis file : molecular-dna_t1.root - done
+G4WT1 > --> Event 10 starts with initial seeds (84298934,10781015).
+G4WT2 > ... create file : molecular-dna_t2.root - done
+G4WT2 > ... open analysis file : molecular-dna.root - done
+G4WT2 > ... open analysis file : molecular-dna_t2.root - done
+G4WT2 > --> Event 20 starts with initial seeds (66164949,74734322).
+G4WT3 > ... create file : molecular-dna_t3.root - done
+G4WT3 > ... open analysis file : molecular-dna.root - done
+G4WT3 > ... open analysis file : molecular-dna_t3.root - done
+G4WT3 > --> Event 30 starts with initial seeds (89735328,75065313).
+G4WT0 > 
+G4WT0 > DNAIndependentReactionTimeModel will be used ==========================
+G4WT0 > 
+G4WT0 > =======================================================================
+G4WT0 > 
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 32
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 1
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 4
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 50
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 1
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 8
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 72
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 1
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 13
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 45
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 3
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 8
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 140
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 1
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 20
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 115
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 3
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 23
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 59
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 3
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 7
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 17
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 133
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 23
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 129
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 45
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 62
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 5
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 33
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 1
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 5
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 144
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 34
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 74
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 8
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 136
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 35
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 81
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 3
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 7
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 250
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 7
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 66
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 132
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 17
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 89
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 3
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 19
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 26
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 4
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 36
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 4
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 14
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 36
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 3
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > --> Event 40 starts with initial seeds (22129312,9225935).
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 127
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 21
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 77
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 13
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 243
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 7
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 55
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 23
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 1
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 18
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 68
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 3
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 9
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > --> Event 50 starts with initial seeds (77887881,50412524).
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 164
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 5
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 36
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 55
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 4
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 11
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 26
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 8
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 82
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 1
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 13
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > --> Event 60 starts with initial seeds (20360371,12350899).
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 116
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 1
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 22
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 183
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 4
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 38
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 131
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 1
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 27
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 41
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 0
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 4
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 114
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 34
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 72
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 1
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 19
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 109
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT2 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 14
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 157
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 3
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT1 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 43
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 140
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 1
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT0 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 43
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 190
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 3
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 36
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 2 value 60
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 3 value 2
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+G4WT3 > 
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+*** G4Exception : Analysis_W001
+      issued by : G4TNtupleManager<NT,FT>::FillNtupleTColumn
+Column type does not match:  ntuple 3 column 4 value 20
+*** This is just a warning message. ***
+-------- WWWW -------- G4Exception-END --------- WWWW -------
+
+Job finished at: Wed Jun  3 09:19:35 AM MST 2026
