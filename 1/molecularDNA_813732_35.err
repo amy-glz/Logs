@@ -1,0 +1,2 @@
+cp: error writing './geometries/8strands_50nm_turn.txt': Input/output error
+cp: cannot stat '/lustre/home/agonzalez/SimGeant4/G4.V11-Yuca/DNA/LET/BuildShin/geometries/prisms_plasmids_positions_500ngpul.txt': Cannot send after transport endpoint shutdown

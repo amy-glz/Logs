@@ -1,0 +1,21 @@
+========================================
+ Array Job:   813732
+ Task ID:     35
+ Node:        amdcpu-hpc-01
+ Carpeta:     1MeV
+ Energía G4:  1 MeV
+ Eventos:     100
+========================================
+pre spack
+spack loaded
+Spack 2
+Limpieza total
+Toolchain único GCC 14
+Forzar compiladores
+✅ Entorno listo
+CC  = /shared/spack/opt/spack/linux-almalinux9-zen4/gcc-11.4.1/gcc-14.2.0-hyrafnszq6htvex7ham2k4v2ug57brjt/bin/gcc
+CXX = /shared/spack/opt/spack/linux-almalinux9-zen4/gcc-11.4.1/gcc-14.2.0-hyrafnszq6htvex7ham2k4v2ug57brjt/bin/g++
+cmake = /usr/bin/cmake
+cmake version 3.26.5
+Running molecularDNA in /lustre/home/agonzalez/SimGeant4/G4.V11-Yuca/DNA/LET/BuildShin/1MeV/run-LET_35
+Job finished at: Tue Jun  2 06:45:18 PM MST 2026
